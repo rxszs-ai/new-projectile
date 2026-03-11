@@ -1,0 +1,233 @@
+body{
+background:linear-gradient(120deg,#0f0f0f,#2c2c2c,#5a5a5a);
+color:white;
+margin:0;
+font-family:Segoe UI, Arial, sans-serif;
+text-align:center;
+}
+
+/* HEADER */
+
+header{
+padding:40px 20px;
+background:rgba(0,0,0,0.4);
+box-shadow:0 5px 15px rgba(0,0,0,0.5);
+}
+
+.subtitulo{
+opacity:0.8;
+font-size:18px;
+}
+
+/* LAYOUT */
+
+main{
+max-width:1000px;
+margin:auto;
+padding:20px;
+}
+
+section{
+margin:50px 0;
+}
+
+/* CONTAINER DO GATO */
+
+.gato{
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+}
+
+/* IMAGEM DO MAXWELL */
+
+.gato img{
+
+display:block;
+margin:auto;
+
+width:350px;
+max-width:100%;
+
+border-radius:20px;
+
+box-shadow:0 20px 40px rgba(0,0,0,0.7);
+
+transition:transform 0.4s;
+
+animation:entradaMaxwell 1.2s ease;
+
+}
+
+.gato img:hover{
+transform:scale(1.05);
+}
+
+/* ANIMAÇÃO DE ENTRADA */
+
+@keyframes entradaMaxwell{
+
+0%{
+opacity:0;
+transform:scale(0.7) rotate(-10deg);
+}
+
+100%{
+opacity:1;
+transform:scale(1) rotate(0deg);
+}
+
+}
+
+/* LEGENDA */
+
+figcaption{
+margin-top:10px;
+opacity:0.7;
+}
+
+/* BOTÕES */
+
+.botoes{
+margin-top:20px;
+}
+
+button{
+
+padding:12px 25px;
+font-size:16px;
+
+border:none;
+border-radius:25px;
+
+cursor:pointer;
+margin:10px;
+
+transition:all 0.3s;
+
+}
+
+.botao-simples{
+background:#444;
+color:white;
+}
+
+.botao-simples:hover
+
+.botao-estiloso{
+background:linear-gradient(45deg,#ff4d4d,#ff0000);
+color:white;
+}
+
+.botao-estiloso:hover{
+transform:scale(1.1);
+}
+
+.botao-reset{
+background:#008cff;
+color:white;
+}
+
+.botao-reset:hover
+
+/* SEÇÃO DADOS */
+
+.dados{
+display:flex;
+flex-direction:column;
+align-items:center;
+text-align:center;
+}
+
+/* TABELA */
+
+table{
+
+margin:40px auto;
+
+border-collapse:collapse;
+
+width:70%;
+
+background:rgba(0,0,0,0.4);
+
+border-radius:10px;
+
+overflow:hidden;
+
+}
+
+/* CÉLULAS */
+
+th,td{
+
+border:2px solid white;
+
+padding:12px 20px;
+
+text-align:center;
+
+}
+
+/* CABEÇALHO */
+
+th{
+background:#111;
+font-size:18px;
+}
+
+/* LINHAS ALTERNADAS */
+
+tr:nth-child(even){
+background:rgba(255,255,255,0.05);
+}
+
+/* FOOTER */
+
+footer{
+
+margin-top:60px;
+
+padding:20px;
+
+background:#111;
+
+opacity:0.7;
+
+}
+
+/* RESPONSIVIDADE */
+
+/* Tablets */
+
+@media (max-width:1024px){
+
+.gato img{
+width:300px;
+}
+
+table{
+width:85%;
+}
+
+}
+
+/* Celulares */
+
+@media (max-width:480px){
+
+.gato img{
+width:90%;
+}
+
+table{
+width:95%;
+font-size:14px;
+}
+
+header{
+padding:25px 10px;
+}
+
+}
